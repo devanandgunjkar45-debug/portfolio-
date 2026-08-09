@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Devanand Gunjkar</title>
+<meta name="description" content="Selected projects by Devanand Gunjkar, Python & AI Engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projects">
+
+<div id="progress-bar"></div>
+<div id="cursor-glow"></div>
+<canvas id="node-bg"></canvas>
+
+<header>
+  <nav class="wrap">
+    <a href="index.html" class="logo">dev<span>.</span>and()</a>
+    <ul class="navlinks">
+      <li><a href="index.html" data-nav="home">home</a></li>
+      <li><a href="index.html#about" data-nav="home">about</a></li>
+      <li><a href="projects.html" data-nav="projects">projects</a></li>
+      <li><a href="contact.html" data-nav="contact">contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Say hello →</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div id="mobile-menu">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="index.html#about" data-nav="home">About</a>
+    <a href="projects.html" data-nav="projects">Projects</a>
+    <a href="contact.html" data-nav="contact">Contact</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="page-hero">
+    <div class="eyebrow reveal">03 / SELECTED WORK</div>
+    <h1 class="reveal">Projects</h1>
+    <p class="section-sub reveal">Placeholder projects — swap in real work, links, and descriptions. Filter by category below.</p>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ai">AI / ML</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+      <button class="filter-btn" data-filter="data">Data</button>
+    </div>
+
+    <div class="project-grid reveal-stagger">
+      <div class="project-card" data-category="ai">
+        <span class="ptag">AI / ML</span>
+        <h3>Project One</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+      <div class="project-card" data-category="backend">
+        <span class="ptag">Backend</span>
+        <h3>Project Two</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+      <div class="project-card" data-category="automation">
+        <span class="ptag">Automation</span>
+        <h3>Project Three</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+      <div class="project-card" data-category="data">
+        <span class="ptag">Data</span>
+        <h3>Project Four</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+      <div class="project-card" data-category="ai">
+        <span class="ptag">AI / ML</span>
+        <h3>Project Five</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+      <div class="project-card" data-category="backend">
+        <span class="ptag">Backend</span>
+        <h3>Project Six</h3>
+        <p>Short description of what this project does, the problem it solves, and the stack used to build it.</p>
+        <div class="project-links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© <span id="year"></span> Devanand Gunjkar. Built with Python-shaped precision.</span>
+  <div class="socials">
+    <a href="https://github.com/devanandgunjkar" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/devanandgunjkar" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:gujkardevanand22@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
